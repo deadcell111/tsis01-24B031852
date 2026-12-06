@@ -97,18 +97,16 @@
   }
 
   function initLangSwitch() {
-    for (var i = 0; i < LANGS.length; i++) {
-      (function (lang) {
-        var btn = document.querySelector('[data-testid="lang-' + lang + '"]');
-        if (!btn) return;
-        btn.addEventListener("click", function () {
-          if (lang === currentLang) return;
-          var scrollY = window.scrollY;
-          applyLang(lang);
-          window.scrollTo(0, scrollY);
-        });
-      })(LANGS[i]);
-    }
+    LANGS.forEach(function (lang) {
+      var btn = document.querySelector('[data-testid="lang-' + lang + '"]');
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        if (lang === currentLang) return;
+        var scrollY = window.scrollY;
+        applyLang(lang);
+        window.scrollTo(0, scrollY);
+      });
+    });
   }
 
   function closeMenu() {

@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-06",
+ "url": "http://localhost:8767/",
+ "results": {
+  "T-01": {
+   "ok": true,
+   "actual": "lang=ru; intro starts: '\u0422\u0430\u043b\u0433\u0430\u0442 \u041a\u043e\u0436\u0430\u0445\u043c\u0435\u0442\u043e\u0432\\n\\n\u0421\u0442\u0443\u0434\u0435\u043d\u0442 \u043d\u0430\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u00ab\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u0430'"
+  },
+  "T-02": {
+   "ok": true,
+   "actual": "['kk:kk:\u0411\u0456\u043b\u0456\u043c', 'en:en:Education']"
+  },
+  "T-03": {
+   "ok": true,
+   "actual": "after reload=kk; ?lang=ru -> ru"
+  },
+  "T-04": {
+   "ok": true,
+   "actual": "['kk:True', 'ru:True', 'en:True']"
+  },
+  "T-05": {
+   "ok": true,
+   "actual": "[['https://github.com/deadcell111/halykbank-ai-agent-v2', 'noopener noreferrer', '_blank'], ['https://github.com/deadcell111/support-triage-engine', 'noopener noreferrer', '_blank']]"
+  },
+  "T-07": {
+   "ok": true,
+   "actual": "leaks=[]; links=['https://github.com/deadcell111', 'https://www.linkedin.com/in/talgat-kozhakhmetov-712a81364/']"
+  },
+  "T-13": {
+   "ok": true,
+   "actual": "leaks=[] (kk, ru, en page text scanned for phone/email/address/grade words)"
+  },
+  "T-08": {
+   "ok": true,
+   "actual": "['kk:True', 'ru:True', 'en:True']"
+  },
+  "T-09": {
+   "ok": true,
+   "actual": "window.__pwn=None; injected elements=0"
+  },
+  "T-11": {
+   "ok": true,
+   "actual": "{'landmarks': True, 'skip': True, 'h1': 1, 'labels': True, 'imgs': True, 'lang': True}"
+  },
+  "T-10": {
+   "ok": true,
+   "actual": "{320: True, 375: True, 768: True, 1440: True}"
+  },
+  "T-14": {
+   "ok": false,
+   "actual": "41966 bytes in 6 responses (all https)"
+  },
+  "T-16": {
+   "ok": true,
+   "actual": "scrollY before=2079 after=2079"
+  },
+  "T-15": {
+   "ok": true,
+   "actual": "kk=en keys:True, ru=en keys:True, count=65"
+  },
+  "T-06": {
+   "ok": true,
+   "actual": "nav hidden first=True; 8 links visible after open=True; closes after click=True"
+  },
+  "T-12": {
+   "ok": false,
+   "actual": "https=False; dangerous sinks in app.js=[]"
+  }
+ }
+}
