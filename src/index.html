@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal website of Talgat Kozhakhmetov, a Software Engineering student at KBTU in Almaty.">
+  <title>Talgat Kozhakhmetov - Software Engineering student, KBTU</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip.label">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#intro" data-i18n="site.name">Talgat Kozhakhmetov</a>
+      <button class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:menu.label">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+      </button>
+      <nav id="nav" class="nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="#intro" data-i18n="nav.intro">Home</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Interests</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch">
+        <button type="button" data-testid="lang-kk" data-i18n="lang.kk" aria-pressed="false">KK</button>
+        <button type="button" data-testid="lang-ru" data-i18n="lang.ru" aria-pressed="false">RU</button>
+        <button type="button" data-testid="lang-en" data-i18n="lang.en" aria-pressed="true">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-section="intro" class="section reveal">
+      <div class="wrap">
+        <h1 data-i18n="intro.heading">Talgat Kozhakhmetov</h1>
+        <p class="lead" data-i18n="intro.lead">Software Engineering student at KBTU in Almaty. I build small, well-tested projects and I am learning data science and machine learning from the fundamentals.</p>
+        <a class="btn" href="#projects" data-i18n="intro.cta">See projects</a>
+      </div>
+    </section>
+
+    <section data-section="education" class="section reveal">
+      <div class="wrap">
+        <h2 data-i18n="education.heading">Education</h2>
+        <ol class="timeline">
+          <li><p data-i18n="education.item1">Kazakh-British Technical University (KBTU), Almaty - bachelor's programme in Software Engineering.</p></li>
+          <li><p data-i18n="education.item2">Gymnasium No. 13, Almaty - finished school with honours (red certificate).</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section data-section="subjects" class="section reveal">
+      <div class="wrap">
+        <h2 data-i18n="subjects.heading">Subjects</h2>
+        <p data-i18n="subjects.intro">Courses I studied or am studying at KBTU.</p>
+        <ul class="cards">
+          <li class="card reveal">
+            <h3 data-i18n="subjects.db.title">Databases</h3>
+            <p data-i18n="subjects.db.desc">Relational modelling, SQL and PostgreSQL. Lab work is public on GitHub.</p>
+          </li>
+          <li class="card reveal">
+            <h3 data-i18n="subjects.oop.title">Object-Oriented Programming and Design</h3>
+            <p data-i18n="subjects.oop.desc">Java, class design and a final project.</p>
+          </li>
+          <li class="card reveal">
+            <h3 data-i18n="subjects.web.title">Web Development</h3>
+            <p data-i18n="subjects.web.desc">HTML, CSS and JavaScript/TypeScript coursework.</p>
+          </li>
+          <li class="card reveal">
+            <h3 data-i18n="subjects.python.title">Programming in Python</h3>
+            <p data-i18n="subjects.python.desc">Course exercises in Python.</p>
+          </li>
+          <li class="card reveal">
+            <h3 data-i18n="subjects.se.title">Software Engineering (in progress)</h3>
+            <p data-i18n="subjects.se.desc">Requirements, design, testing, review and deployment. This website is part of it.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section data-section="activities" class="section reveal">
+      <div class="wrap">
+        <h2 data-i18n="activities.heading">Interests and achievements</h2>
+        <ul class="plain-list">
+          <li data-i18n="activities.i1">Playing the dombra, a traditional Kazakh two-string instrument.</li>
+          <li data-i18n="activities.i2">Working out in the gym.</li>
+          <li data-i18n="activities.i3">Watching films.</li>
+        </ul>
+        <p class="achievement" data-i18n="activities.ach">Finished school with honours (red certificate).</p>
+      </div>
+    </section>
+
+    <section data-section="projects" class="section reveal">
+      <div class="wrap">
+        <h2 data-i18n="projects.heading">Projects</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <h3 data-i18n="projects.p1.title">Halyk Bank AI agent</h3>
+            <p data-i18n="projects.p1.desc">An AI agent that reads messy financial PDFs and decides, for each covenant, whether a corporate loan was breached. It parses covenant wording into arithmetic expressions instead of matching a fixed list. Score: 0.9722 on the public set and 0.80 on the private set.</p>
+            <a class="text-link" href="https://github.com/deadcell111/halykbank-ai-agent-v2" target="_blank" rel="noopener noreferrer" data-i18n="projects.p1.link">View on GitHub</a>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="projects.p2.title">Support triage engine</h3>
+            <p data-i18n="projects.p2.desc">A three-stage pipeline over 1.5 million support tickets that asks whether an AI should answer each one. Key finding: a failed AI attempt costs 13.9 extra hours, more than a correct automation saves, so the goal became automating only what the model is sure about.</p>
+            <a class="text-link" href="https://github.com/deadcell111/support-triage-engine" target="_blank" rel="noopener noreferrer" data-i18n="projects.p2.link">View on GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="plans" class="section reveal">
+      <div class="wrap">
+        <h2 data-i18n="plans.heading">Plans</h2>
+        <p data-i18n="plans.text">After my bachelor's degree I plan to continue to a master's degree focused on data science and machine learning, and to keep building data projects that come with a cost model.</p>
+      </div>
+    </section>
+
+    <section data-section="contact" class="section reveal">
+      <div class="wrap">
+        <h2 data-i18n="contact.heading">Contact</h2>
+        <p data-i18n="contact.text">Choose how to reach me.</p>
+        <ul class="contact-links">
+          <li><a class="text-link" href="https://github.com/deadcell111" target="_blank" rel="noopener noreferrer" data-i18n="contact.github">GitHub</a></li>
+          <li><a class="text-link" href="https://www.linkedin.com/in/talgat-kozhakhmetov-712a81364/" target="_blank" rel="noopener noreferrer" data-i18n="contact.linkedin">LinkedIn</a></li>
+        </ul>
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="contact.name">Your name</label>
+            <input type="text" id="f-name" name="name" autocomplete="name" aria-describedby="name-error" required>
+            <p class="error" id="name-error" role="alert" hidden data-i18n="contact.err.name">Please enter your name (2-60 characters).</p>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="contact.email">Your email</label>
+            <input type="email" id="f-email" name="email" autocomplete="email" aria-describedby="email-error" required>
+            <p class="error" id="email-error" role="alert" hidden data-i18n="contact.err.email">Please enter a valid email address.</p>
+          </div>
+          <div class="field">
+            <label for="f-message" data-i18n="contact.message">Message</label>
+            <textarea id="f-message" name="message" rows="6" aria-describedby="message-error" required></textarea>
+            <p class="error" id="message-error" role="alert" hidden data-i18n="contact.err.message">Please write a message (10-1000 characters).</p>
+          </div>
+          <button class="btn" type="submit" data-i18n="contact.send">Send</button>
+          <p class="success" id="form-success" role="status" hidden data-i18n="contact.success">Your mail app will open with the message ready to send. Nothing is stored on this website.</p>
+        </form>
+      </div>
+    </section>
+
+    <section data-section="privacy" class="section reveal">
+      <div class="wrap">
+        <h2 data-i18n="privacy.heading">Privacy</h2>
+        <p data-i18n="privacy.text">This site shows only what I chose to publish: my name, university, major, school name and city, hobbies, public GitHub projects and links. I do not publish a phone number, home address, grades, documents, private photos or other people's data. The contact form stores nothing; it only opens your mail app. This site sets no cookies and uses no analytics. Your language choice is saved only in your browser.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p data-i18n="footer.text">(c) 2026 Talgat Kozhakhmetov. Built with Bolt.new for a Software Engineering course.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n/en.js"></script>
+  <script src="js/i18n/ru.js"></script>
+  <script src="js/i18n/kk.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
