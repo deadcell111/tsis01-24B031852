@@ -12,7 +12,7 @@ All scripts run Chrome through Playwright (Python). Results are saved in the rep
 Other checks: the three i18n files have identical keys (65 each); `grep` finds no `innerHTML`, `outerHTML`, `eval(` or `document.write`; `grep "http://" src` finds nothing; the TLS certificate of the hosted site is issued by ZeroSSL and valid until 2027-02-20 (`openssl s_client`).
 
 ## Manual user testing
-- **Done by the author (and the AI agent) on 2026-12-06:** the hosted site was opened in the author's own Chrome in Russian; the page loaded and the education timeline and language buttons were visible. This is not an independent test.
+- **Done by the author's Chrome with the AI agent on 2026-12-06:** the hosted site was opened in the author's own Chrome; the page loaded, and an in-page script checked sections, language switching, validation messages and HTTPS resources (`docs/evidence/hosted_inbrowser_check.md`). This is not an independent test by another person.
 - **Testing with another person: NOT DONE YET at the time of writing.** The task requires at least one other person. Rows T-17 and T-18 in `docs/tests.csv` are marked `NOT RUN` and will be filled in with the person's role (not their name), date, device and findings only after the test really happens.
 
 ## Defects and corrections

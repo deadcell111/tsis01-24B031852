@@ -21,7 +21,8 @@ https://talgat-tsis01.infinityfreeapp.com/
 - `tests/e2e.py` against the hosted URL: 51/51 passed at the first run after upload (desktop 1280 px and mobile 375 px, Kazakh, Russian, English).
 - Certificate checked with `openssl s_client`: ZeroSSL, valid until 2027-02-20.
 - Hosted page opened in the author's normal Chrome: Russian page, header, language buttons, education timeline all visible.
-- Not re-run later: the host started to answer the automated test browser with an error page (see limitations), so the remaining hosted-only tests are judged from the first run.
+- After the final upload (refactored `app.js`, 6,867 bytes, same size as `src/js/app.js`) the checks were repeated inside the author's normal Chrome: HTTPS, 8 sections, three languages with correct `lang`, title and headings, Russian validation messages, same keys in all dictionaries, all resources HTTPS from one host (`docs/evidence/hosted_inbrowser_check.md`).
+- The Playwright scripts could not be re-run against the host after that, because the host began to answer the automated test browser with an error page (see limitations).
 
 ## Hosting limitations
 1. **Bot protection of the free host.** InfinityFree answers clients that do not run JavaScript (for example `curl`) with a short JavaScript challenge page (`aes.js`), and the page URL gets `?i=1` after the challenge in a normal browser. A normal browser passes it. After many automated requests from one computer, the host also answered the test browser with "DNS Resolution Error - Domain Not Found, Or Domain not added" while the author's normal Chrome still loaded the site. An automated grader may therefore see an error page; free hosting gives no setting to turn this off.
