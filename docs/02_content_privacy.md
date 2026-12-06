@@ -6,10 +6,10 @@ All facts below were provided by the site owner (Talgat Kozhakhmetov) in the cha
 | # | Item | Languages | Source | Owner | Status |
 |---|---|---|---|---|---|
 | C-01 | Name and one-sentence introduction | kk, ru, en | owner, chat | Talgat Kozhakhmetov | written |
-| C-02 | Education: KBTU, major Software Engineering, Gymnasium No. 13 Almaty, honours certificate | kk, ru, en | owner, chat | owner | written |
-| C-03 | Subjects: Databases, OOP and Design, Web Development, Programming in Python, Software Engineering (in progress) | kk, ru, en | owner's public coursework repos (database_labs, oop-final, Web-Dev, pp2) and this course | owner | written, owner to confirm names |
+| C-02 | Education: KBTU, School of Information Technology and Engineering (SITE), major Information Systems, Gymnasium No. 13 Almaty, honours certificate | kk, ru, en | owner, chat | owner | written |
+| C-03 | Subjects: course titles only, grouped into five cards (programming; mathematics and algorithms; data and the web; computer systems and networks; information systems, with the current courses marked "in progress") | kk, ru, en | owner's public coursework repos (database_labs, oop-final, Web-Dev, pp2) and this course | owner | written, owner to confirm names |
 | C-04 | Interests: dombra, gym, films | kk, ru, en | owner, chat | owner | written |
-| C-05 | Achievement: school finished with honours (red certificate) | kk, ru, en | owner, chat | owner | written |
+| C-05 | Achievements: school finished with honours (red certificate); first place at a city mathematics olympiad (stated by the owner, no certificate shown, no year) | kk, ru, en | owner, chat | owner | written |
 | C-06 | Project 1: Halyk Bank AI agent (scores 0.9722 and 0.80) | kk, ru, en | owner's public GitHub profile README and repository halykbank-ai-agent-v2 | owner | written |
 | C-07 | Project 2: Support triage engine (1.5M tickets, 13.9 hours) | kk, ru, en | owner's public GitHub profile README and repository support-triage-engine | owner | written |
 | C-08 | Future plans: master's degree in data science / machine learning | kk, ru, en | owner, chat (field taken from the profile README "Right now: DS / ML") | owner | written, owner to confirm field |
@@ -27,7 +27,7 @@ All facts below were provided by the site owner (Talgat Kozhakhmetov) in the cha
 | Previous school: name and city | public | "Gymnasium No. 13, Almaty"; no address, no class or teacher names |
 | School honours certificate | public | stated as a fact, no document is shown |
 | Interests (dombra, gym, films) | public | |
-| Subjects studied | public | titles and short descriptions only, no grades |
+| Subjects studied | public | titles only; taken from the owner's own course list. GPA, credits, grades and the transcript itself are NOT published |
 | Two GitHub projects, GitHub and LinkedIn links | public | all already public on the owner's profile |
 | Contact e-mail address | public, but only in the contact form code | the address is already published on the owner's GitHub profile; it is not printed on the page |
 | Reason for the master's degree plan | omitted | the owner's personal motive is not needed on a public site |

@@ -48,6 +48,12 @@ Statements by the agent in this session (copied from the conversation, in order)
 
 > Файлы на сервере правильные: в `en.js` уже стоит «Claude». Подвал со старым текстом я видел из-за кеша браузера […] Добавляю к ссылкам номер версии (`?v=2`), чтобы браузер точно загрузил новые файлы, и выкладываю ещё раз.
 
+## Follow-up in the same stage (content correction)
+
+**User** (summarised, not quoted): the student corrected the programme to Information Systems at the School of Information Technology and Engineering (SITE), pasted lists of completed and current courses (the pasted transcript also contained credits and a GPA, which are deliberately not reproduced here or on the site), and asked to add a city-level first place in a mathematics olympiad as an achievement.
+
+**Agent**: replaced "Software Engineering student" by "Information Systems student" in all three languages and in the meta data, grouped the course titles into five cards with the current courses marked "in progress", added the olympiad as a second achievement, kept grades, GPA and credits off the site, synchronised the English fallback text in the HTML with the dictionary, added `translate="no"` and a `notranslate` meta tag (the author's Chrome had machine-translated the page and overwritten our translations), and bumped the asset version to `?v=3`. The tests were updated (T-04 now looks for "Information Systems").
+
 ## Output used
 
 All of it: the new `src/index.html`, `src/css/styles.css`, `src/js/app.js` (active-link highlight, scroll lock while the mobile menu is open), the unchanged i18n dictionaries except for the footer sentence, the new nav-scroll test, and the mailto guard in the tests.

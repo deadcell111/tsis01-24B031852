@@ -37,7 +37,7 @@ with sync_playwright() as p:
     rec("T-03", a=="kk" and c=="ru", f"after reload={a}; ?lang=ru -> {c}")
     # T-04 / AC-04
     ok=True; info=[]
-    for l,exp in [("kk",["ҚБТУ","Бағдарламалық инженерия","13"]),("ru",["КБТУ","Программная инженерия","13"]),("en",["KBTU","Software Engineering","13"])]:
+    for l,exp in [("kk",["ҚБТУ","Ақпараттық жүйелер","13"]),("ru",["КБТУ","Информационные системы","13"]),("en",["KBTU","Information Systems","13"])]:
         pg.click(f'[data-testid=lang-{l}]'); t=pg.inner_text('[data-section=education]'); good=all(x in t for x in exp); ok&=good; info.append(f"{l}:{good}")
     rec("T-04", ok, info)
     # T-05 / AC-05

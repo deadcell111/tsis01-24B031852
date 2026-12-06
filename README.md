@@ -1,7 +1,7 @@
 # TSIS #01 personal website
 
 ## Student
-Talgat Kozhakhmetov, student ID 24B031852, KBTU Software Engineering, group `Tue, 13 - 16`.
+Talgat Kozhakhmetov, student ID 24B031852, KBTU, School of Information Technology and Engineering (SITE), Information Systems, group `Tue, 13 - 16`.
 
 ## Links
 - Website (HTTPS): https://talgat-tsis01.infinityfreeapp.com/
