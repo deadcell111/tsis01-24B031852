@@ -6,9 +6,22 @@ base, out = sys.argv[1], sys.argv[2]
 R = {}
 def rec(tid, ok, actual): R[tid] = {"ok": bool(ok), "actual": str(actual)[:300]}; print("PASS" if ok else "FAIL", tid, str(actual)[:120])
 SEC = ["intro","education","subjects","activities","projects","plans","contact","privacy"]
+HITS=[0]
+def safe_submit(page):
+    """Click submit only if the mailto rewrite is active, so the mail app can never be launched."""
+    assert HITS[0] > 0, 'mailto guard inactive - refusing to submit the form'
+    page.click('#contact-form button[type=submit]')
+
+def block_mailto(page):
+    """Tests must never launch the user's mail app: rewrite the mailto navigation into a variable."""
+    def fix(route):
+        r = route.fetch(); HITS[0] += 1; body = r.text().replace("window.location.href =", "window.__mailto =")
+        route.fulfill(response=r, body=body)
+    page.route("**/js/app.js*", fix)
+
 with sync_playwright() as p:
     b = p.chromium.launch(channel="chrome")
-    ctx = b.new_context(viewport={"width":1280,"height":800}, locale="en-US"); pg = ctx.new_page(); pg.goto(base); pg.wait_for_load_state("networkidle")
+    ctx = b.new_context(viewport={"width":1280,"height":800}, locale="en-US"); pg = ctx.new_page(); block_mailto(pg); pg.goto(base); pg.wait_for_load_state("networkidle")
     # T-01 / AC-01
     pg.click('[data-testid=lang-ru]'); t = pg.inner_text('[data-section=intro]')
     rec("T-01", pg.evaluate("document.documentElement.lang")=="ru" and re.search("[а-я]{5,}", t) and "Software Engineering student" not in t, f"lang=ru; intro starts: {t[:50]!r}")
@@ -42,13 +55,13 @@ with sync_playwright() as p:
     # T-08 / AC-08
     ok=True; info=[]
     for l in ["kk","ru","en"]:
-        pg.click(f'[data-testid=lang-{l}]'); u0=pg.url; pg.fill('#f-name',''); pg.fill('#f-email','not-an-email'); pg.fill('#f-message','x'); pg.click('#contact-form button[type=submit]')
+        pg.click(f'[data-testid=lang-{l}]'); u0=pg.url; pg.fill('#f-name',''); pg.fill('#f-email','not-an-email'); pg.fill('#f-message','x'); safe_submit(pg)
         msgs=[pg.inner_text(f'#{i}-error') for i in ("name","email","message")]; exp=[pg.evaluate("window.I18N['%s']['contact.err.%s']"%(l,k)) for k in ("name","email","message")]
         good = msgs==exp and pg.url==u0 and not pg.locator('#form-success').is_visible(); ok&=good; info.append(f"{l}:{good}")
     rec("T-08", ok, info)
     # T-09 / AC-09
     pg.click('[data-testid=lang-en]'); pg.fill('#f-name','<b>Mallory</b>'); pg.fill('#f-email','a@b.co'); pg.fill('#f-message','<script>window.__pwn=1</script><img src=x onerror="window.__pwn=2">')
-    pg.click('#contact-form button[type=submit]'); pg.wait_for_timeout(500)
+    safe_submit(pg); pg.wait_for_timeout(500)
     pwn=pg.evaluate("window.__pwn"); inj=pg.evaluate("document.querySelectorAll('main img, main script, main b').length")
     rec("T-09", pwn is None and inj==0, f"window.__pwn={pwn}; injected elements={inj}")
     # T-11 accessibility
@@ -58,9 +71,9 @@ with sync_playwright() as p:
     # T-10 no h-scroll at several widths, T-14 weight, T-16 scroll kept
     ws={}; 
     for w in (320,375,768,1440):
-        c2=b.new_context(viewport={"width":w,"height":800}); q=c2.new_page(); q.goto(base); q.wait_for_load_state("networkidle"); ws[w]=q.evaluate("document.documentElement.scrollWidth<=window.innerWidth"); c2.close()
+        c2=b.new_context(viewport={"width":w,"height":800}); q = c2.new_page(); block_mailto(q); q.goto(base); q.wait_for_load_state("networkidle"); ws[w]=q.evaluate("document.documentElement.scrollWidth<=window.innerWidth"); c2.close()
     rec("T-10", all(ws.values()), ws)
-    sizes=[]; c3=b.new_context(); q=c3.new_page(); q.on("response", lambda r: sizes.append((r.url, len(r.body()) if r.ok else 0))); q.goto(base); q.wait_for_load_state("networkidle")
+    sizes=[]; c3=b.new_context(); q = c3.new_page(); block_mailto(q); q.on("response", lambda r: sizes.append((r.url, len(r.body()) if r.ok else 0))); q.goto(base); q.wait_for_load_state("networkidle")
     tot=sum(s for _,s in sizes); rec("T-14", tot<1_000_000 and all(u.startswith("https://") for u,_ in sizes), f"{tot} bytes in {len(sizes)} responses (all https)"); c3.close()
     pg.set_viewport_size({"width":1280,"height":800}); pg.evaluate("window.scrollTo(0, document.querySelector('[data-section=plans]').offsetTop)"); y0=pg.evaluate("Math.round(scrollY)"); pg.click('[data-testid=lang-ru]'); y1=pg.evaluate("Math.round(scrollY)")
     rec("T-16", abs(y1-y0)<=2 and y0>500, f"scrollY before={y0} after={y1}")
@@ -68,7 +81,7 @@ with sync_playwright() as p:
     par=pg.evaluate("(()=>{const k=l=>Object.keys(I18N[l]).sort().join();return [k('kk')==k('en'),k('ru')==k('en'),Object.keys(I18N.en).length]})()")
     rec("T-15", par[0] and par[1], f"kk=en keys:{par[0]}, ru=en keys:{par[1]}, count={par[2]}")
     # T-06 mobile menu
-    c4=b.new_context(viewport={"width":375,"height":700}); m=c4.new_page(); m.goto(base); m.wait_for_load_state("networkidle")
+    c4=b.new_context(viewport={"width":375,"height":700}); m = c4.new_page(); block_mailto(m); m.goto(base); m.wait_for_load_state("networkidle")
     hid=not m.locator('#nav').is_visible(); m.click('[data-testid=menu]'); vis=m.locator('#nav a').count(); allv=all(m.locator(f'#nav a[href="#{s}"]').is_visible() for s in SEC)
     m.click('#nav a[href="#privacy"]'); closed=not m.locator('#nav').is_visible()
     rec("T-06", hid and allv and vis==8 and closed and m.evaluate("document.documentElement.scrollWidth<=innerWidth"), f"nav hidden first={hid}; 8 links visible after open={allv}; closes after click={closed}"); c4.close()

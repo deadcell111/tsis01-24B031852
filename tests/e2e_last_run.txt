@@ -3,7 +3,7 @@ PASS desktop charset/viewport/title
 PASS desktop sections present 
 PASS desktop all images have alt 
 PASS desktop no http:// requests 
-PASS desktop only same-host requests {'localhost:8765'}
+PASS desktop only same-host requests {'localhost:8774'}
 PASS desktop no console errors []
 PASS desktop lang-kk: html lang 
 PASS desktop lang-kk: pressed 
@@ -22,7 +22,7 @@ PASS mobile375 charset/viewport/title
 PASS mobile375 sections present 
 PASS mobile375 all images have alt 
 PASS mobile375 no http:// requests 
-PASS mobile375 only same-host requests {'localhost:8765'}
+PASS mobile375 only same-host requests {'localhost:8774'}
 PASS mobile375 no console errors []
 PASS menu button visible on mobile 
 PASS menu opens (aria-expanded) 
@@ -39,6 +39,7 @@ PASS mobile375 lang-en: html lang
 PASS mobile375 lang-en: pressed 
 PASS mobile375 lang-en: English content 
 PASS mobile375 lang-en: title translated 
+PASS desktop: every nav link scrolls its section into view []
 PASS form kk: 3 errors shown, translated Атыңызды енгізіңіз (2-60 таңба).
 PASS form ru: 3 errors shown, translated Введите имя (2-60 символов).
 PASS form en: 3 errors shown, translated Please enter your name (2-60 characters).
@@ -50,4 +51,4 @@ PASS browser ru-RU default -> ru
 PASS browser fr-FR default -> en 
 PASS external links all https + noopener 4
 
-51/51 passed
+52/52 passed

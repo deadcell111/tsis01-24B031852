@@ -17,7 +17,7 @@ The full machine-readable list is in `docs/requirements.csv` (11 functional requ
 One-page personal website with eight sections (intro, education, subjects, activities, projects, plans, contact, privacy), three languages (kk, ru, en), a language switcher on every screen size, a mobile menu, and a contact form that only opens the visitor's mail app. Static HTML, CSS and vanilla JavaScript, hosted on InfinityFree over HTTPS.
 
 ## Constraints
-- Individual, original work; first version generated with a free vibe-coding platform (Bolt.new, free tokens, no purchases).
+- Individual, original work; first draft generated with a free vibe-coding platform (Bolt.new, free tokens, no purchases), delivered site redesigned and generated with Claude.
 - Free hosting and a free subdomain; everything must use HTTPS.
 - Public repository: no secrets, no private data, no hosting credentials, no test logins.
 - Deadline: Sunday 2026-12-06, 23:59 (UTC+5). Wrong formatting is rejected, no resubmission.

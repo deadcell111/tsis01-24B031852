@@ -7,6 +7,7 @@ This repository is a personal website (kk / ru / en) for TSIS #01. Agents may ed
 - Serve locally: `cd src && python3 -m http.server 8000` and open http://localhost:8000/
 - Automated checks (needs Python, `pip install playwright`, Chrome): `python3 -I tests/e2e.py http://localhost:8000/` and `python3 -I tests/ac_tests.py http://localhost:8000/ tests/ac_results_local.json`
 - Screenshots: `python3 -I tests/shots.py <url> docs/evidence/screenshots`
+- The tests rewrite the form's `mailto:` navigation, so they never open a mail app; do not add tests that bypass `safe_submit`.
 - Deploy: zip the contents of `src/` (so `index.html` is at the zip root) and use the InfinityFree File Manager "Upload & Unzip" in `htdocs`.
 
 ## Conventions

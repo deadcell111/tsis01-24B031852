@@ -1,7 +1,7 @@
 @startsalt
 ' Desktop wireframe (1280 px) - PlantUML salt
 {+
-  { <b>Talgat Kozhakhmetov | Home | Education | Subjects | Interests | Projects | Plans | Contact | Privacy | [KK] | [RU] | [EN] }
+  { <b>Talgat Kozhakhmetov | (Home | Education | Subjects | Interests | Projects | Plans | Contact | Privacy) floating pill | [KK] | [RU] | [EN] }
   ==
   { <size:24><b>Talgat Kozhakhmetov
     Software Engineering student at KBTU in Almaty ...

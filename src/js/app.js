@@ -114,6 +114,7 @@
     var btn = document.querySelector('[data-testid="menu"]');
     if (nav && nav.classList.contains("open")) {
       nav.classList.remove("open");
+      document.documentElement.classList.remove("menu-open");
       if (btn) btn.setAttribute("aria-expanded", "false");
     }
   }
@@ -125,6 +126,7 @@
 
     btn.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
+      document.documentElement.classList.toggle("menu-open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     });
 
@@ -161,6 +163,27 @@
     for (var i = 0; i < els.length; i++) {
       observer.observe(els[i]);
     }
+  }
+
+  function initActiveNav() {
+    var links = document.querySelectorAll("#nav a[href^='#']");
+    var sections = document.querySelectorAll("[data-section]");
+    if (!links.length || !("IntersectionObserver" in window)) return;
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          for (var i = 0; i < links.length; i++) {
+            var on = links[i].getAttribute("href") === "#" + entry.target.id;
+            links[i].classList.toggle("active", on);
+            if (on) links[i].setAttribute("aria-current", "true");
+            else links[i].removeAttribute("aria-current");
+          }
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    for (var j = 0; j < sections.length; j++) observer.observe(sections[j]);
   }
 
   function setError(input, errorEl, hasError) {
@@ -230,5 +253,6 @@
   initLangSwitch();
   initMenu();
   initReveal();
+  initActiveNav();
   initForm();
 })();

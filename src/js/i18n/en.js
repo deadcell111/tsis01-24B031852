@@ -64,5 +64,5 @@ window.I18N.en = {
   "contact.success": "Your mail app will open with the message ready to send. Nothing is stored on this website.",
   "privacy.heading": "Privacy",
   "privacy.text": "This site shows only what I chose to publish: my name, university, major, school name and city, hobbies, public GitHub projects and links. I do not publish a phone number, home address, grades, documents, private photos or other people's data. The contact form stores nothing; it only opens your mail app. This site sets no cookies and uses no analytics. Your language choice is saved only in your browser.",
-  "footer.text": "(c) 2026 Talgat Kozhakhmetov. Built with Bolt.new for a Software Engineering course."
+  "footer.text": "(c) 2026 Talgat Kozhakhmetov. Built with Claude for a Software Engineering course."
 };

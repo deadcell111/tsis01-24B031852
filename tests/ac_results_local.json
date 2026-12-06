@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "url": "http://localhost:8767/",
+ "url": "http://localhost:8775/",
  "results": {
   "T-01": {
    "ok": true,
@@ -48,11 +48,11 @@
   },
   "T-14": {
    "ok": false,
-   "actual": "41966 bytes in 6 responses (all https)"
+   "actual": "50026 bytes in 6 responses (all https)"
   },
   "T-16": {
    "ok": true,
-   "actual": "scrollY before=2079 after=2079"
+   "actual": "scrollY before=3416 after=3416"
   },
   "T-15": {
    "ok": true,
