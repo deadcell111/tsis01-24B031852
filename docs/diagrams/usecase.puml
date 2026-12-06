@@ -1,0 +1,22 @@
+@startuml
+' Use-case diagram (PlantUML)
+left to right direction
+actor Visitor
+actor "Author (owner)" as Owner
+rectangle "Personal website" {
+  usecase "Read sections" as UC1
+  usecase "Switch language KK/RU/EN" as UC2
+  usecase "Open project on GitHub" as UC3
+  usecase "Use mobile menu" as UC4
+  usecase "Send message (opens mail app)" as UC5
+  usecase "Validate form input" as UC6
+  usecase "Edit texts in i18n files" as UC7
+}
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+UC5 .> UC6 : <<include>>
+Owner --> UC7
+@enduml

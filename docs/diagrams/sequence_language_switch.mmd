@@ -1,0 +1,21 @@
+%% Sequence: language switching and contact form (Mermaid)
+sequenceDiagram
+  actor V as Visitor
+  participant B as Language button (data-testid=lang-xx)
+  participant A as app.js
+  participant D as window.I18N[lang]
+  participant S as localStorage
+  V->>B: click RU
+  B->>A: applyLang("ru")
+  A->>D: read dictionary
+  A->>A: set html lang, title, meta description
+  A->>A: set textContent of every [data-i18n] node
+  A->>S: save "ru" (try/catch)
+  A-->>V: page in Russian, scroll position kept
+  V->>A: submit contact form
+  A->>A: validate name, email, message
+  alt invalid
+    A-->>V: show translated error (role=alert), aria-invalid=true
+  else valid
+    A->>V: open mailto: link (encodeURIComponent), show success text
+  end

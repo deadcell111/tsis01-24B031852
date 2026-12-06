@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/deadcell111/tsis01-24B031852
+Vibe platform project: Bolt.new (free plan). The project link is not shareable and gives access to the author's account, so it is not published here. First-version evidence is in docs/evidence/ and ai/exchange-02.md.

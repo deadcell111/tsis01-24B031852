@@ -1,0 +1,23 @@
+@startsalt
+' Mobile wireframe (375 px) - PlantUML salt
+{+
+  { <b>Talgat Kozhakhmetov | [ = ] }
+  { [KK] | [RU] | [EN] }
+  ==
+  { <size:20><b>Talgat Kozhakhmetov
+    Software Engineering student at KBTU ...
+    [ See projects ] }
+  --
+  { <b>Education (timeline, one column) }
+  { <b>Subjects (cards stacked) }
+  { <b>Interests and achievements }
+  { <b>Projects (cards stacked) }
+  { <b>Plans }
+  { <b>Contact (form fields full width) }
+  { <b>Privacy }
+  ==
+  { footer }
+  .
+  { Menu open: Home | Education | Subjects | Interests | Projects | Plans | Contact | Privacy }
+}
+@endsalt

@@ -1,0 +1,18 @@
+%% Component diagram (Mermaid)
+flowchart LR
+  subgraph Browser
+    HTML["index.html (markup, data-i18n, data-section)"]
+    CSS["css/styles.css"]
+    APP["js/app.js (language, menu, form, reveal)"]
+    KK["js/i18n/kk.js"]
+    RU["js/i18n/ru.js"]
+    EN["js/i18n/en.js"]
+    LS[("localStorage: portfolio-lang")]
+  end
+  HTML --> CSS
+  HTML --> KK & RU & EN
+  HTML --> APP
+  APP --> KK & RU & EN
+  APP --> LS
+  APP -->|"mailto: link"| MAIL["visitor's mail app"]
+  HOST["InfinityFree (HTTPS, htdocs)"] --> HTML
