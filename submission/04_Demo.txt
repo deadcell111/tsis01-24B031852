@@ -1,4 +1,5 @@
-URL: https://talgat-tsis01.infinityfreeapp.com/
+URL: https://deadcell111.github.io/tsis01-24B031852/
+Backup copy (same files, free InfinityFree host, may show a JS check page or a DNS-cache error): https://talgat-tsis01.infinityfreeapp.com/
 Commit: v1.0
 Test credentials: not required (the site has no login)
 Known limitations:

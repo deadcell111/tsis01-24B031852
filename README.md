@@ -1,6 +1,8 @@
 # TSIS #01 personal website
 
-> **Known issue - the site may show a DNS error for some visitors.** The site is on free InfinityFree hosting. Its correct address is `185.27.134.103`, but InfinityFree also has a placeholder address (`185.27.134.24`) that shows the page "DNS Resolution Error - Domain Not Found, Or Domain not added to hosting account" for names it does not know yet. A visitor's provider or Wi-Fi can keep this old answer in its DNS cache for up to 24 hours, so the site may not open for them although it works for others (this happened to the first person who tested it).
+> **Hosting note.** The main site is on GitHub Pages (the `gh-pages` branch holds an exact copy of `src/` from the tag `v1.0`), which opens immediately. It was moved there from InfinityFree because that free host showed a JavaScript check page on the first visit and some visitors got a DNS error. The InfinityFree copy stays as a backup.
+>
+> **Known issue of the backup copy - the site may show a DNS error for some visitors.** The site is on free InfinityFree hosting. Its correct address is `185.27.134.103`, but InfinityFree also has a placeholder address (`185.27.134.24`) that shows the page "DNS Resolution Error - Domain Not Found, Or Domain not added to hosting account" for names it does not know yet. A visitor's provider or Wi-Fi can keep this old answer in its DNS cache for up to 24 hours, so the site may not open for them although it works for others (this happened to the first person who tested it).
 > **Fix for the visitor:** open the site on mobile data instead of Wi-Fi, or switch the DNS to `8.8.8.8` / `1.1.1.1` (Android: Settings > Network > Private DNS > `dns.google`), or use a VPN or another network. Nothing is wrong with the files; they were verified in a normal browser.
 > Also: the free host may show a short JavaScript check page first (the address then gets `?i=1`) and may block automated clients that do not run JavaScript.
 
@@ -8,7 +10,8 @@
 Talgat Kozhakhmetov, student ID 24B031852, KBTU, School of Information Technology and Engineering (SITE), Information Systems, group `Tue, 13 - 16`.
 
 ## Links
-- Website (HTTPS): https://talgat-tsis01.infinityfreeapp.com/
+- Website (HTTPS, GitHub Pages, main address): https://deadcell111.github.io/tsis01-24B031852/
+- Backup copy (InfinityFree): https://talgat-tsis01.infinityfreeapp.com/
 - Repository: https://github.com/deadcell111/tsis01-24B031852
 - Release: tag `v1.0`
 - Vibe-coding platform: Claude (Claude Code, Claude Sonnet 5.5) generated and designed the delivered site. An earlier first draft made with Bolt.new was replaced because of a navigation bug and a weak design; it is kept in the history (commit c68ee8f) and documented in `ai/exchange-02.md`. No shareable project link exists (the work was done in a local session).
