@@ -6,5 +6,5 @@ Known limitations:
 - The free host may answer automated clients with a JavaScript challenge page or an error page; a normal browser loads the site.
 - The contact form opens the visitor's mail app (mailto:) addressed to a dedicated public address that the author chose (visible in js/app.js). It was never submitted end-to-end in tests.
 - The first screen after a cold start may show a short host check page (the browser passes it and the address gets ?i=1).
-- The Kazakh and Russian texts were drafted by an AI assistant and are not yet reviewed by an independent speaker.
+- The Kazakh and Russian texts were drafted by an AI assistant; the author read them and found no errors (no independent third-party review).
 - The manual test with another person and the teacher checkpoints are not recorded yet (see docs/04_testing.md and docs/08_checkpoints.md).
