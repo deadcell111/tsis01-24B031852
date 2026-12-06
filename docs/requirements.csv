@@ -1,1 +1,35 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Home page shows a short introduction and a clear language selector,high,1
+FR-02,FR,,Visitor can switch between Kazakh Russian and English from every main page without losing the current page,high,1
+FR-03,FR,,Education section presents KBTU the major and the previous high school,high,1
+FR-04,FR,,Subjects section lists completed subjects with accurate short descriptions,medium,1
+FR-05,FR,,Activities section presents interests achievements and extracurricular activities,medium,1
+FR-06,FR,,Projects section shows evidence of skills with links only to safe public pages,high,2
+FR-07,FR,,Plans section presents future study and career plans,medium,2
+FR-08,FR,,Contact section offers one contact method that does not expose private identifiers,high,1
+FR-09,FR,,Privacy section states what is published and what is intentionally omitted,high,1
+FR-10,FR,,Navigation reaches every section in at most two interactions on desktop and mobile,high,1
+FR-11,FR,,Contact form validates input and shows validation messages in the selected language,medium,2
+NFR-01,NFR,,Responsive layout: no horizontal scrolling at 375 px width and usable up to 1440 px,high,1
+NFR-02,NFR,,Usability: consistent structure and terminology across the three languages,high,1
+NFR-03,NFR,,Accessibility: every image has alt text; semantic landmarks; keyboard operable controls; sufficient colour contrast,high,1
+NFR-04,NFR,,Privacy: no phone number home address grades documents or private photos are published,high,1
+NFR-05,NFR,,Security: every public URL and asset uses HTTPS; no secrets in the repository or history; all user input is validated and never inserted as HTML,high,1
+NFR-06,NFR,,Performance: each page under 1 MB without framework downloads and no render-blocking third-party scripts,medium,2
+NFR-07,NFR,,Maintainability: content and translations are kept in separate data files from markup and styling,medium,1
+US-01,US,FR-02,As a visitor I want to read the site in Russian so that I understand it in my language,high,1
+US-02,US,FR-02,As a visitor I want to read the site in Kazakh and English so that I can use my preferred language,high,1
+US-03,US,FR-03,As a recruiter I want to see the education details so that I can judge the background,high,1
+US-04,US,FR-06,As a visitor I want to open the projects so that I can see real evidence of skills,high,2
+US-05,US,FR-10,As a mobile visitor I want a menu so that I can reach every section on a small screen,high,1
+US-06,US,FR-08,As a visitor I want a safe way to contact the author so that I can reach out without private data being exposed,high,1
+US-07,US,FR-11,As a visitor I want clear validation messages so that I can correct a form mistake in my language,medium,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then the visible text is Russian and the html lang attribute is ru",high,1
+AC-02,AC,US-02,"Given any main page, When I select KK or EN, Then the text switches and html lang is kk or en",high,1
+AC-03,AC,US-02,"Given I selected a language, When I move to another page or reload, Then the same language stays selected",high,1
+AC-04,AC,US-03,"Given the education section, When I open it, Then KBTU the major and the previous high school are shown in the chosen language",high,1
+AC-05,AC,US-04,"Given the projects section, When I click a project link, Then it opens a safe public HTTPS page",high,2
+AC-06,AC,US-05,"Given a 375 px wide screen, When I press the menu button, Then every section link is reachable and the page has no horizontal scrolling",high,1
+AC-07,AC,US-06,"Given the contact section, When I read it, Then one contact method is offered and no phone number or home address appears",high,1
+AC-08,AC,US-07,"Given the contact form, When I submit it empty or with an invalid email, Then a validation message appears in the selected language and nothing is sent",medium,2
+AC-09,AC,US-07,"Given the contact form, When I enter markup such as a script tag, Then it is shown as plain text and is never executed",medium,2
