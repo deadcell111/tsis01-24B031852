@@ -1,0 +1,53 @@
+PASS desktop no horizontal scroll 1280
+PASS desktop charset/viewport/title 
+PASS desktop sections present 
+PASS desktop all images have alt 
+PASS desktop no http:// requests 
+PASS desktop only same-host requests {'localhost:8765'}
+PASS desktop no console errors []
+PASS desktop lang-kk: html lang 
+PASS desktop lang-kk: pressed 
+PASS desktop lang-kk: Cyrillic content 
+PASS desktop lang-kk: title translated 
+PASS desktop lang-ru: html lang 
+PASS desktop lang-ru: pressed 
+PASS desktop lang-ru: Cyrillic content 
+PASS desktop lang-ru: title translated 
+PASS desktop lang-en: html lang 
+PASS desktop lang-en: pressed 
+PASS desktop lang-en: English content 
+PASS desktop lang-en: title translated 
+PASS mobile375 no horizontal scroll 375
+PASS mobile375 charset/viewport/title 
+PASS mobile375 sections present 
+PASS mobile375 all images have alt 
+PASS mobile375 no http:// requests 
+PASS mobile375 only same-host requests {'localhost:8765'}
+PASS mobile375 no console errors []
+PASS menu button visible on mobile 
+PASS menu opens (aria-expanded) 
+PASS nav visible after open 
+PASS mobile375 lang-kk: html lang 
+PASS mobile375 lang-kk: pressed 
+PASS mobile375 lang-kk: Cyrillic content 
+PASS mobile375 lang-kk: title translated 
+PASS mobile375 lang-ru: html lang 
+PASS mobile375 lang-ru: pressed 
+PASS mobile375 lang-ru: Cyrillic content 
+PASS mobile375 lang-ru: title translated 
+PASS mobile375 lang-en: html lang 
+PASS mobile375 lang-en: pressed 
+PASS mobile375 lang-en: English content 
+PASS mobile375 lang-en: title translated 
+PASS form kk: 3 errors shown, translated Атыңызды енгізіңіз (2-60 таңба).
+PASS form ru: 3 errors shown, translated Введите имя (2-60 символов).
+PASS form en: 3 errors shown, translated Please enter your name (2-60 characters).
+PASS form: invalid values rejected 
+PASS form: valid input shows success, no errors 
+PASS ?lang=kk sets html lang 
+PASS language persisted in localStorage 
+PASS browser ru-RU default -> ru 
+PASS browser fr-FR default -> en 
+PASS external links all https + noopener 4
+
+51/51 passed
