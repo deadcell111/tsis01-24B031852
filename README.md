@@ -1,5 +1,9 @@
 # TSIS #01 personal website
 
+> **Known issue - the site may show a DNS error for some visitors.** The site is on free InfinityFree hosting. Its correct address is `185.27.134.103`, but InfinityFree also has a placeholder address (`185.27.134.24`) that shows the page "DNS Resolution Error - Domain Not Found, Or Domain not added to hosting account" for names it does not know yet. A visitor's provider or Wi-Fi can keep this old answer in its DNS cache for up to 24 hours, so the site may not open for them although it works for others (this happened to the first person who tested it).
+> **Fix for the visitor:** open the site on mobile data instead of Wi-Fi, or switch the DNS to `8.8.8.8` / `1.1.1.1` (Android: Settings > Network > Private DNS > `dns.google`), or use a VPN or another network. Nothing is wrong with the files; they were verified in a normal browser.
+> Also: the free host may show a short JavaScript check page first (the address then gets `?i=1`) and may block automated clients that do not run JavaScript.
+
 ## Student
 Talgat Kozhakhmetov, student ID 24B031852, KBTU, School of Information Technology and Engineering (SITE), Information Systems, group `Tue, 13 - 16`.
 

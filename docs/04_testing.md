@@ -13,7 +13,7 @@ Other checks: the three i18n files have identical keys (65 each); `grep` finds n
 
 ## Manual user testing
 - **Done by the author's Chrome with the AI agent on 2026-12-06:** the hosted site was opened in the author's own Chrome; the page loaded, and an in-page script checked sections, language switching, validation messages and HTTPS resources (`docs/evidence/hosted_inbrowser_check.md`). This is not an independent test by another person.
-- **Testing with another person: NOT DONE YET at the time of writing.** The task requires at least one other person. Rows T-17 and T-18 in `docs/tests.csv` are marked `NOT RUN` and will be filled in with the person's role (not their name), date, device and findings only after the test really happens.
+- **Testing with another person: done on 2026-12-06 (evening).** A friend of the author (not named here) opened the hosted site on their own device. They first got a DNS error page (defect D-8 below); after changing network/DNS the site opened, and the author reports that the friend tested it and everything worked. Device and a detailed findings list were not recorded; this is the author's report, not a written test protocol. Row T-17 in `docs/tests.csv` says so. Row T-18 (independent reading of the Kazakh and Russian texts) is still `NOT RUN`.
 
 ## Defects and corrections
 | # | Defect | Found by | Fix |
@@ -25,6 +25,7 @@ Other checks: the three i18n files have identical keys (65 each); `grep` finds n
 | D-5 | Navigation did nothing: links pointed to `#education` etc., but Bolt's sections had no `id` (found by the author on a phone) | the author; my first test only checked that the menu closed | `id` on every section in the redesign; test T-21 clicks each link and measures the scroll |
 | D-6 | Test runs submitted the form with valid data and opened the author's mail app (`mailto:`) | the author ("stop opening the mail") | the tests rewrite the mailto navigation into a variable and stop if that guard is inactive (`safe_submit`) |
 | D-7 | After redeploy, the author's browser still showed the old dictionary text (cached `en.js`) | in-browser hosted check | `?v=2` on all asset links |
+| D-8 | The first outside tester could not open the site: DNS error page "Domain Not Found" (stale DNS cache of the host's placeholder address 185.27.134.24, correct address 185.27.134.103, cache up to 24 h) | the friend who tested | not a file defect; documented in README.md, submission/04_Demo.txt, submission.json and docs/06_deployment.md with the visitor fix (mobile data, DNS 8.8.8.8 / 1.1.1.1, VPN); the site worked after that |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 - **HTTPS:** the site is served only over HTTPS (ZeroSSL certificate); all links and assets use HTTPS; no `http://` string in the source; no mixed content (test in e2e.py).

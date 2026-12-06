@@ -2,6 +2,7 @@ URL: https://talgat-tsis01.infinityfreeapp.com/
 Commit: v1.0
 Test credentials: not required (the site has no login)
 Known limitations:
+- DNS CACHE: some visitors see "DNS Resolution Error - Domain Not Found" because their provider cached the host's placeholder address 185.27.134.24 (correct address: 185.27.134.103; cache lasts up to 24 h). Fix: use mobile data, or set DNS 8.8.8.8 / 1.1.1.1, or a VPN. This happened to the first person who tested the site; after switching network/DNS it worked.
 - The free host may answer automated clients with a JavaScript challenge page or an error page; a normal browser loads the site.
 - The contact form recipient is a placeholder address until the author decides which address to publish.
 - The first screen after a cold start may show a short host check page (the browser passes it and the address gets ?i=1).

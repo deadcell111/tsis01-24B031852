@@ -14,9 +14,10 @@
     ],
     "has_auth": false,
     "known_limitations": [
+        "Some visitors may see a DNS error page (InfinityFree placeholder address cached by their provider for up to 24 h); fix: mobile data, DNS 8.8.8.8/1.1.1.1 or VPN",
         "Free host may answer automated clients with a JavaScript challenge or error page",
         "Contact form recipient is still a placeholder address",
         "Kazakh and Russian texts are AI-drafted and not yet reviewed by an independent speaker",
-        "Manual test with another person and teacher checkpoints are not recorded yet"
+        "Teacher checkpoints are not recorded yet"
     ]
 }
