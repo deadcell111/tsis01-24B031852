@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var CONTACT_EMAIL = "contact@example.com";
+  var CONTACT_EMAIL = "supernaturalpowers047@gmail.com";
   var STORAGE_KEY = "portfolio-lang";
   var LANGS = ["kk", "ru", "en"];
   var currentLang = "en";

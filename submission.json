@@ -16,7 +16,7 @@
     "known_limitations": [
         "Some visitors may see a DNS error page (InfinityFree placeholder address cached by their provider for up to 24 h); fix: mobile data, DNS 8.8.8.8/1.1.1.1 or VPN",
         "Free host may answer automated clients with a JavaScript challenge or error page",
-        "Contact form recipient is still a placeholder address",
+        "Contact form uses mailto: (needs a mail app on the visitor's device); the recipient is a dedicated public address chosen by the author, and sending was not tested end-to-end",
         "Kazakh and Russian texts are AI-drafted and not yet reviewed by an independent speaker",
         "Teacher checkpoints are not recorded yet"
     ]

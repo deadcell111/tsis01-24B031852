@@ -3,7 +3,7 @@ PASS desktop charset/viewport/title
 PASS desktop sections present 
 PASS desktop all images have alt 
 PASS desktop no http:// requests 
-PASS desktop only same-host requests {'localhost:8778'}
+PASS desktop only same-host requests {'localhost:8779'}
 PASS desktop no console errors []
 PASS desktop lang-kk: html lang 
 PASS desktop lang-kk: pressed 
@@ -22,7 +22,7 @@ PASS mobile375 charset/viewport/title
 PASS mobile375 sections present 
 PASS mobile375 all images have alt 
 PASS mobile375 no http:// requests 
-PASS mobile375 only same-host requests {'localhost:8778'}
+PASS mobile375 only same-host requests {'localhost:8779'}
 PASS mobile375 no console errors []
 PASS menu button visible on mobile 
 PASS menu opens (aria-expanded) 
